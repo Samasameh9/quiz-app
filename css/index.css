@@ -1,0 +1,75 @@
+body {
+  background-color: #ffffff;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 200 200'%3E%3Cpolygon fill='%23DCEFFA' points='100 0 0 100 100 100 100 200 200 100 200 0'/%3E%3C/svg%3E");
+}
+.correct,
+.correct:hover {
+  --main-color: #7cb518 !important;
+  background-color: var(--main-color);
+  color: #fff !important;
+}
+
+.wrong,
+.wrong:hover {
+  --main-color: #bf0603 !important;
+  background-color: var(--main-color);
+  color: #fff !important;
+}
+.heading {
+  --radius: 10px;
+  width: fit-content;
+  padding: 6px;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: var(--radius);
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+.heading h1 {
+  font-size: 50px;
+  padding: 15px;
+  background-image: linear-gradient(30deg, #eee, #fff);
+  font-family: "Electrolize", sans-serif;
+  border-radius: inherit;
+}
+
+.question {
+  background-color: #fff;
+  position: relative;
+}
+
+.question h2 {
+  font-family: "Dosis", sans-serif;
+  font-weight: 600;
+}
+
+.choices {
+  gap: 10px;
+}
+
+.choices li {
+  --main-color: #434371;
+  width: calc((100% - 10px) / 2);
+  font-size: 19px;
+  font-weight: 600;
+  border-radius: 100vh;
+  border: 2px solid var(--main-color);
+  color: var(--main-color);
+  padding: 5px 12px;
+  transition: background-color 350ms, color 350ms;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.choices li:hover {
+  background-color: var(--main-color);
+  color: #f1f1f1;
+}
+
+.question i {
+  cursor: pointer;
+}
